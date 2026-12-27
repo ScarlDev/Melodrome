@@ -1,0 +1,12 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Melodrome
+GenericName=Reproductor de música Navidrome
+Comment=Reproductor ligero OpenSubsonic / Navidrome con soporte MPRIS2
+Exec=melodrome
+Icon=dev.houseoconnection.melodrome
+Terminal=false
+Categories=AudioVideo;Audio;Player;Music;GTK;
+Keywords=Music;Navidrome;Subsonic;FLAC;Opus;Spotify;
+StartupWMClass=dev.houseoconnection.melodrome

@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="bgGrad" cx="50%" cy="32%" r="72%">
+      <stop offset="0%" stop-color="#1C3324"/>
+      <stop offset="55%" stop-color="#111714"/>
+      <stop offset="100%" stop-color="#090B0A"/>
+    </radialGradient>
+    <linearGradient id="accentGrad" x1="20%" y1="15%" x2="80%" y2="85%">
+      <stop offset="0%" stop-color="#2CE86F"/>
+      <stop offset="55%" stop-color="#1DB954"/>
+      <stop offset="100%" stop-color="#128A3C"/>
+    </linearGradient>
+    <radialGradient id="glowGrad" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#1DB954" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#1DB954" stop-opacity="0.0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Fondo redondeado moderno para escritorio -->
+  <rect x="24" y="24" width="464" height="464" rx="112" fill="url(#bgGrad)"/>
+  <rect x="26" y="26" width="460" height="460" rx="110" fill="none" stroke="#FFFFFF" stroke-opacity="0.09" stroke-width="4"/>
+
+  <!-- Halo sutil verde -->
+  <circle cx="256" cy="256" r="196" fill="url(#glowGrad)"/>
+
+  <!-- Disco principal esmeralda -->
+  <circle cx="256" cy="256" r="154" fill="url(#accentGrad)"/>
+
+  <!-- Surco sutil de vinilo interior -->
+  <circle cx="256" cy="256" r="134" fill="none" stroke="#08140C" stroke-opacity="0.16" stroke-width="3"/>
+
+  <!-- Ecualizador estilizado formando una "M" de Melodrome -->
+  <g fill="#0A120D">
+    <!-- Barra 1 (pilar izquierdo M) -->
+    <rect x="148" y="176" width="32" height="160" rx="16"/>
+    <!-- Barra 2 (hombro izquierdo M) -->
+    <rect x="194" y="204" width="32" height="104" rx="16"/>
+    <!-- Barra 3 (valle central M) -->
+    <rect x="240" y="230" width="32" height="72" rx="16"/>
+    <!-- Barra 4 (hombro derecho M) -->
+    <rect x="286" y="204" width="32" height="104" rx="16"/>
+    <!-- Barra 5 (pilar derecho M) -->
+    <rect x="332" y="176" width="32" height="160" rx="16"/>
+  </g>
+</svg>
